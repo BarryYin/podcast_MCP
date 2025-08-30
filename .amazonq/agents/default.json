@@ -1,0 +1,63 @@
+{
+  "name": "default-agent",
+  "version": "1.0.0",
+  "description": "Default agent configuration",
+  "mcpServers": {
+    "letter_counter": {
+      "url": "http://127.0.0.1:7860/gradio_api/mcp/sse",
+      "headers": {
+        "word": "rubby",
+        "letter": "b"
+      },
+      "timeout": 60000,
+      "disabled": false
+    },
+    "generate_podcast": {
+      "url": "http://127.0.0.1:7860/gradio_api/mcp/sse",
+      "disabled": false,
+      "timeout": 60000,
+      "headers": {
+        "topic": "12345"
+      }
+    }
+  },
+  "tools": [
+    "fsRead",
+    "fsWrite",
+    "fsReplace",
+    "listDirectory",
+    "fileSearch",
+    "executeBash",
+    "codeReview",
+    "displayFindings",
+    "@letter_counter",
+    "@generate_podcast"
+  ],
+  "allowedTools": [
+    "fsRead",
+    "fsWrite",
+    "fsReplace",
+    "listDirectory",
+    "fileSearch",
+    "codeReview",
+    "displayFindings"
+  ],
+  "toolsSettings": {
+    "execute_bash": {
+      "alwaysAllow": [
+        {
+          "preset": "readOnly"
+        }
+      ]
+    },
+    "use_aws": {
+      "alwaysAllow": [
+        {
+          "preset": "readOnly"
+        }
+      ]
+    }
+  },
+  "includedFiles": [],
+  "resources": []
+}
