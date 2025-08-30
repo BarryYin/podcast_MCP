@@ -18,6 +18,7 @@ coverage.xml
 *.log
 .git
 .mypy_cache
+podcost.py
 .pytest_cache
 .hypothesis
 
