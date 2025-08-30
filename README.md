@@ -33,7 +33,7 @@ pip install -r requirements.txt
 ## 启动服务器
 
 ```bash
-python podcast_mcp.py
+python app.py
 ```
 
 服务器启动后会显示：
